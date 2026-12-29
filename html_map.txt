@@ -1,0 +1,6 @@
+Ref: main@429030de | Lines: 352 | Bytes: 100187
+Style blocks: 1 | Script tags: 2
+IDs (39): an, app, av, bar, bk, bnm, bunny, carrot, cl, cr, crc, crg, dlg, dt, ef, eye, fab, fe, nav, nm, ov, pc, pf, ph, pi, pk, pl, pl2, ps, sb, sc, sg, sp, spl, sq, sup, toast, tt, vu
+Functions (96): NP, accent, agM, ask, avCalc, avD, avSched, avSet, avTest, avTog, bkApply, bkAsk, bkBox, bkExport, bkImport, bkOk, bkParse, bkText, bkUndo, chart, chips, ck, convAll, cov, cq, cqs, delP, delTx, demo, dfld, empty, evDn, evForm, evHome, evOn, evRow, evTog, evcAll, exp, expT, expense, fld, freeSale, h2x, ic, k, old, opt, ov, padd, pal, pay, pcal, pcp, pday, pick, pk, pkc, pkd, pkt, pl, pl2, pm, ppick, ppv, preset, prodForm, psh, ptm, ptv, restock, row, saleOv, save, saveP, scan, setCur, sg, stats, stockVal, sum, tfld, tg, toast, today, uid, vAg, vAna, vAv, vHome, vProd, vRep, vSet, vVentas, wipe, x2h
+Events (0): 
+Media/Asset refs (0): 
